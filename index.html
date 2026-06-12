@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekologi Dalam Al-Qur'an - E-Book & Review</title>
+    <style>
+        :root {
+            --primary-blue: #0A2540;
+            --accent-gold: #D4AF37;
+            --light-gold: #F4E8C1;
+            --text-white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+            background-color: #f4f6f9;
+        }
+
+        /* Topbar Navigasi */
+        .navbar {
+            background-color: var(--primary-blue);
+            border-bottom: 3px solid var(--accent-gold);
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            height: 60px;
+            position: relative;
+            z-index: 1000;
+        }
+
+        .nav-brand {
+            color: var(--accent-gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-right: 30px;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            height: 100%;
+        }
+
+        .nav-item {
+            position: relative;
+            height: 100%;
+        }
+
+        .nav-link {
+            color: var(--text-white);
+            text-decoration: none;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            height: 100%;
+            transition: background 0.3s, color 0.3s;
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+
+        .nav-link:hover, .nav-item:hover .nav-link {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--accent-gold);
+        }
+
+        /* Dropdown Menu */
+        .dropdown {
+            position: absolute;
+            top: 60px;
+            left: 0;
+            background-color: var(--primary-blue);
+            border: 1px solid var(--accent-gold);
+            border-top: none;
+            min-width: 300px;
+            display: none;
+            list-style: none;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .dropdown li a {
+            color: var(--text-white);
+            padding: 12px 20px;
+            text-decoration: none;
+            display: block;
+            font-size: 0.9rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .dropdown li a:hover {
+            background-color: var(--accent-gold);
+            color: var(--primary-blue);
+            font-weight: bold;
+        }
+
+        .nav-item:hover .dropdown {
+            display: block;
+        }
+
+        /* Container Iframe */
+        .content-container {
+            flex: 1;
+            width: 100%;
+            height: calc(100vh - 60px);
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="homepage.html" target="content-frame" class="nav-brand">Ekologi Qur'ani</a>
+        
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="homepage.html" target="content-frame" class="nav-link">Home</a>
+            </li>
+            
+            <li class="nav-item">
+                <span class="nav-link">Materi E-Book ↓</span>
+                <ul class="dropdown">
+                    <li><a href="bab1.html" target="content-frame"><b>BAB 1:</b> Prinsip Dasar Etika Lingkungan</a></li>
+                    <li><a href="bab2.html" target="content-frame"><b>BAB 2:</b> Etika Pemanfaatan & SDA</a></li>
+                    <li><a href="bab3.html" target="content-frame"><b>BAB 3:</b> Kebersihan Bagian Dari Iman</a></li>
+                    <li><a href="bab4.html" target="content-frame"><b>BAB 4:</b> Perlindungan Makhluk Hidup</a></li>
+                    <li><a href="bab5.html" target="content-frame"><b>BAB 5:</b> Spirit Keberlanjutan Alam</a></li>
+                    <li><a href="info.html" target="content-frame">Daftar Pustaka & Profil Penulis</a></li>
+                </ul>
+            </li>
+
+            <li class="nav-item">
+                <span class="nav-link">Review Website ↓</span>
+                <ul class="dropdown">
+                    <li><a href="review1.pdf" target="content-frame">Analisis Review Website 1</a></li>
+                    <li><a href="review2.pdf" target="content-frame">Analisis Review Website 2</a></li>
+                    <li><a href="review3.pdf" target="content-frame">Analisis Review Website 3</a></li>
+                    <li><a href="review4.pdf" target="content-frame">Analisis Review Website 4</a></li>
+                    <li><a href="review5.pdf" target="content-frame">Analisis Review Website 5</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="content-container">
+        <iframe src="homepage.html" name="content-frame" id="content-frame"></iframe>
+    </div>
+
+</body>
+</html>
